@@ -1,5 +1,4 @@
-# Browser Crawler -
-My task was to create a crawler that will scrape a website for useful information
+The Browser Crawler scrapes a specified URL (Or more in the future) to pull the desired information.
 ### Dependencies -
 Python - https://www.python.org/downloads/  
 Pip - https://pip.pypa.io/en/stable/installing/  
