@@ -9,7 +9,7 @@ The URL :"https://www.eventbrite.com/d/wa--seattle/disability/?page=1" is used i
 
 ### Running the crawler
 Make sure beautiful soup is installed before running.
-Once done just simply navigate to WebCrawler/browserCrawler and select browserCrawler.py
+Once done just simply navigate to scripts/browserCrawler and select browserCrawler.py or crawler.py to run all crawlers.
 A terminal should open and you will see printed messages indicating the queue, the link that is being stored, and if its being ignored.
 
 ### Example of output
