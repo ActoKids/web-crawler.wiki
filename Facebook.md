@@ -2,8 +2,6 @@ The Facebook Crawler scrapes Facebook all events information created by a Facebo
 
 # Dependencies
 Python - https://www.python.org/downloads/
-Pip - https://pip.pypa.io/en/stable/installing/
-Google API - through a pip install below
 
 # How it works
 Facebook data crawling use Facebook Graph API with user access token to scrap the data created only by that user.
