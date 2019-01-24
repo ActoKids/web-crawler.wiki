@@ -16,7 +16,8 @@ Install Python and Pip. From there, you will run the following command:
 Copy their code with your token and the program will return the 10 closest upcoming events on that calendar. This program converts that data into JSON format.
 
 ### Example output
-`{   
+```
+{   
    "Are": {   
        "Title": "Are",   
        "Time": "2019-01-24T14:30:00-08:00",   
@@ -42,4 +43,5 @@ Copy their code with your token and the program will return the 10 closest upcom
        "Time": "2019-02-21T08:00:00-08:00",   
        "Date": null   
    }   
-}`
+}
+```
