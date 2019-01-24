@@ -3,7 +3,7 @@ The Google Calendar Crawler scrapes an individual Google Calendar to pull limite
 ### Dependencies
 Python - https://www.python.org/downloads/   
 Pip - https://pip.pypa.io/en/stable/installing/   
-Google API - through a pip install
+Google API - through a pip install below
 
 ### How it works
 The crawler uses a Google Play Developer token and OAuth to gain access to individual Google Calendars. From there, the crawler scrapes the event title, date, start time and end time.
