@@ -1,12 +1,16 @@
 The Facebook Crawler scrapes Facebook all events information created by a Facebook user.
 
-# Dependencies
+## Dependencies
 Python - https://www.python.org/downloads/
 
-# How it works
+## How it works
 Facebook data crawling use Facebook Graph API with user access token to scrap the data created only by that user.
-Install Python and Pip. From there, you will run the following command:
-Before you run the fbEventCrawler.py, your need to have a Facebook account, an access token, create some facebook events on your facebook account for testing. I. you need to go to terminal and install the following libraries: pip install facebook-sdk pip3 install requests II. You need to have a facebook account, if not create one -->
+Install Python and Pip.
+Before you run the fbEventCrawler.py, your need to have a Facebook account, an access token, create some facebook events on your facebook account for testing. 
+1. You need to go to terminal and install the following libraries: 
+   * pip install facebook-sdk 
+   * pip3 install requests 
+2. You need to have a facebook account, if not create one -->
 Go to link developers.facebook.com, create an account there.
 Go to link developers.facebook.com/tools/explorer. Go to “My apps” drop down in the top right corner and select “add a new app”. Choose a display name and a category and then “Create App ID”.
 Again get back to the same link developers.facebook.com/tools/explorer. You will see “Graph API Explorer” below “My Apps” in the top right corner. From “Graph API Explorer” drop down, select your app. Then, select “Get Token”. From this drop down, select “Get User Access Token”. Select permissions from the menu that appears and then select “Get Access Token.”
@@ -16,7 +20,7 @@ Go to your facebook page and create some events to test out the scrawling of dat
 Finally, you can start running the fbEventCrawler.py the see if the output to data.txt matches with your events info you created on your page.
 
 
-# Example output
+## Example output
 '''
  {
 	"events": {
