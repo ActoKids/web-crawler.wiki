@@ -17,7 +17,7 @@ Finally, you can start running the fbEventCrawler.py the see if the output to da
 
 
 # Example output
-
+'''
 {
 	"events": {
 		"data": [{
@@ -238,3 +238,4 @@ Finally, you can start running the fbEventCrawler.py the see if the output to da
 	},
 	"id": "103592304090531"
 }
+'''
