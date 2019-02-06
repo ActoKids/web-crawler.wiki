@@ -116,4 +116,4 @@ def lambda_handler(event, context):
     }
 ```
 Trigger is currently when the S3 bucket gets updated or receives new data then it will add the content to the DynamoDB
-[Dynamo Table](https://i.ibb.co/N7GWzGC/dynamo.png)
+[![Dynamo Table](https://i.ibb.co/N7GWzGC/dynamo.png)](https://i.ibb.co/N7GWzGC/dynamo.png)
