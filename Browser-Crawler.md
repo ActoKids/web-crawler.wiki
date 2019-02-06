@@ -24,8 +24,10 @@ Selenium is used to access the webpage and click the javascript links to get to 
 # Running the crawler
 Make sure beautiful soup is installed before running.
 Once done just simply navigate to scripts/browserCrawler and select browserCrawler.py or crawler.py to run all crawlers.
-A terminal should open and you will see printed messages indicating the queue, the link that is being stored, and if its being ignored.
+A terminal should open and you will see printed messages indicating the queue, when it finishes the scrape, and if there is any error with a link.
 ![](https://media.giphy.com/media/THldabLHpKDbZbXpcl/source.gif)
+![](https://media.giphy.com/media/3JTVPzxaIxfK0DxYfT/source.gif)
+![](https://media.giphy.com/media/cdCXVKB4sgrN2WfJMC/source.gif)
 # Example of output
 Following is the JSON generated -   
 EventBrite
