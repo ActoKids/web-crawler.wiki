@@ -2,11 +2,11 @@ The Browser Crawler scrapes a specified URL (Or more in the future) to pull the 
 ### Dependencies -
 Python - https://www.python.org/downloads/  
 Pip - https://pip.pypa.io/en/stable/installing/  
-Beautiful Soup 4 - pip install beautifulsoup4
-Boto3 - pip install boto3
-Selenium - pip install selenium
-dateutil - pip install python-dateutil
-datetime - pip install DateTime
+Beautiful Soup 4 - pip install beautifulsoup4   
+Boto3 - pip install boto3   
+Selenium - pip install selenium   
+dateutil - pip install python-dateutil   
+datetime - pip install DateTime   
 
 ### Supported URL's
 ```
