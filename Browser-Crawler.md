@@ -89,6 +89,10 @@ Outdoors for All
     ...
 }
 ```
+# S3
+Once the code finishes writing the JSON file, it will send it to a S3 Bucket
+https://s3-us-west-2.amazonaws.com/mjleontest/browser_event_data.json
+From there we trigger a Lambda function
 # Lambda function
 This Lambda function is used to pull data from a S3 bucket and put this data into a dynamoDB
 ```
@@ -111,4 +115,5 @@ def lambda_handler(event, context):
         'body': json.dumps('Hello from Lambda!')
     }
 ```
+Trigger is currently when the S3 bucket gets updated or receives new data then it will add the content to the DynamoDB
 [Dynamo Table](https://i.ibb.co/N7GWzGC/dynamo.png)
