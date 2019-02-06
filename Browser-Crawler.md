@@ -2,10 +2,19 @@ The Browser Crawler scrapes a specified URL (Or more in the future) to pull the 
 ### Dependencies -
 Python - https://www.python.org/downloads/  
 Pip - https://pip.pypa.io/en/stable/installing/  
-Beautiful Soup 4 - https://www.crummy.com/software/BeautifulSoup/
+Beautiful Soup 4 - pip install beautifulsoup4
+Boto3 - pip install boto3
+Selenium - pip install selenium
+dateutil - pip install python-dateutil
+datetime - pip install DateTime
 
+### Supported URL's
+```
+EVENT_BRITE = "https://www.eventbrite.com/d/wa--seattle/disability/?page=1"
+OFA = "https://outdoorsforall.org/events-news/calendar/"
+```
 ### How it works
-The URL :"https://www.eventbrite.com/d/wa--seattle/disability/?page=1" is used in conjunction with beautifulsoup to parse the html on the page. Once soup has been made it will look for additional links to crawl to for scraping. Each page is scanned looking for a Title, Description, Location, Price, and Date. Other links that are not relevant are ignored once it is determined so.
+Runs a array of URL's to crawl and scrape potential events and is used in conjunction with beautifulsoup to parse the html on the page. Once soup has been made it will look for additional links to crawl to for scraping. Each page is scanned looking for a Title, Description, Location, Price, and Date. Other links that are not relevant are ignored once it is determined so.
 
 ### Running the crawler
 Make sure beautiful soup is installed before running.
@@ -42,4 +51,26 @@ Following is the JSON generated -
     },
     ...
 }
+```
+### Lambda function
+This Lambda function is used to pull data from a S3 bucket and put this data into a dynamoDB
+```
+import json
+import boto3
+s3_client = boto3.client('s3')
+dynamodb = boto3.resource('dynamodb')
+def lambda_handler(event, context):
+    bucket = event['Records'][0]['s3']['bucket']['name']
+    json_file_name = event['Records'][0]['s3']['object']['key']
+    json_object = s3_client.get_object(Bucket=bucket, Key=json_file_name)
+    jsonFileReader = json_object['Body'].read()
+    jsonDict = json.loads(jsonFileReader)
+    table = dynamodb.Table('events')
+    print(str(jsonDict))
+    for row in jsonDict:
+        table.put_item(Item=jsonDict[row])
+    return {
+        'statusCode': 200,
+        'body': json.dumps('Hello from Lambda!')
+    }
 ```
