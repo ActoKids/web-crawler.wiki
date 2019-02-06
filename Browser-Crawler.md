@@ -27,7 +27,8 @@ Once done just simply navigate to scripts/browserCrawler and select browserCrawl
 A terminal should open and you will see printed messages indicating the queue, the link that is being stored, and if its being ignored.
 
 # Example of output
-Following is the JSON generated -
+Following is the JSON generated -   
+EventBrite
 ```
 {
     "https://www.eventbrite.com/e/disability-is-an-asset-an-evening-with-haben-girma-registration-54882695620?aff=ebdssbdestsearch": {
@@ -55,7 +56,8 @@ Following is the JSON generated -
     },
     ...
 }
-```
+```   
+Outdoors for All
 ```
 {
     "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1428&calendar_id=333899&more_info=N&export_date=Jan%2027,%202019&category=8": {
