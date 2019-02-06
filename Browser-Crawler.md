@@ -1,5 +1,5 @@
 The Browser Crawler scrapes a specified URL (Or more in the future) to pull the desired information.
-### Dependencies -
+# Dependencies -
 Python - https://www.python.org/downloads/  
 Pip - https://pip.pypa.io/en/stable/installing/  
 Beautiful Soup 4 - pip install beautifulsoup4   
@@ -8,25 +8,25 @@ Selenium - pip install selenium
 dateutil - pip install python-dateutil   
 datetime - pip install DateTime   
 
-### Supported URL's
+# Supported URL's
 ```
 EVENT_BRITE = "https://www.eventbrite.com/d/wa--seattle/disability/?page=1"
 OFA = "https://outdoorsforall.org/events-news/calendar/"
 ```
-### How it works
+# How it works
 Runs a array of URL's to crawl and scrape potential events and is used in conjunction with beautifulsoup, urllib, and selenium to parse the html on the page. Once soup has been made it will look for additional links to crawl to for scraping. Each page is scanned looking for a Title, Description, Location, Price, and Date. Other links that are not relevant are ignored once it is determined so.
-## Non JavaScript based website - (Such as Eventbrite)
+### Non JavaScript based website - (Such as Eventbrite)
 URLLIB is used to access and return the webpage link. We access and gather the soup data to scrape the page.
 
-## JavaScript based website (Such as Outdoors for All)
+### JavaScript based website (Such as Outdoors for All)
 Selenium is used to access the webpage and click the javascript links to get to the event pages.
 
-### Running the crawler
+# Running the crawler
 Make sure beautiful soup is installed before running.
 Once done just simply navigate to scripts/browserCrawler and select browserCrawler.py or crawler.py to run all crawlers.
 A terminal should open and you will see printed messages indicating the queue, the link that is being stored, and if its being ignored.
 
-### Example of output
+# Example of output
 Following is the JSON generated -
 ```
 {
@@ -57,7 +57,7 @@ Following is the JSON generated -
     ...
 }
 ```
-### Lambda function
+# Lambda function
 This Lambda function is used to pull data from a S3 bucket and put this data into a dynamoDB
 ```
 import json
