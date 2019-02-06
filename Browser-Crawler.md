@@ -79,3 +79,4 @@ def lambda_handler(event, context):
         'body': json.dumps('Hello from Lambda!')
     }
 ```
+![Dynamo results.](https://i.ibb.co/N7GWzGC/dynamo.png)
