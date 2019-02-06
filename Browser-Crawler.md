@@ -14,7 +14,12 @@ EVENT_BRITE = "https://www.eventbrite.com/d/wa--seattle/disability/?page=1"
 OFA = "https://outdoorsforall.org/events-news/calendar/"
 ```
 ### How it works
-Runs a array of URL's to crawl and scrape potential events and is used in conjunction with beautifulsoup to parse the html on the page. Once soup has been made it will look for additional links to crawl to for scraping. Each page is scanned looking for a Title, Description, Location, Price, and Date. Other links that are not relevant are ignored once it is determined so.
+Runs a array of URL's to crawl and scrape potential events and is used in conjunction with beautifulsoup, urllib, and selenium to parse the html on the page. Once soup has been made it will look for additional links to crawl to for scraping. Each page is scanned looking for a Title, Description, Location, Price, and Date. Other links that are not relevant are ignored once it is determined so.
+## Non JavaScript based website - (Such as Eventbrite)
+URLLIB is used to access and return the webpage link. We access and gather the soup data to scrape the page.
+
+## JavaScript based website (Such as Outdoors for All)
+Selenium is used to access the webpage and click the javascript links to get to the event pages.
 
 ### Running the crawler
 Make sure beautiful soup is installed before running.
