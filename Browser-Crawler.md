@@ -30,29 +30,28 @@ A terminal should open and you will see printed messages indicating the queue, t
 Following is the JSON generated -
 ```
 {
-    "Disabilities Rock!": {
-        "Title": "Disabilities Rock!",
-        "Date": "Wed, February 6, 2019",
-        "Location": " Expedia Group 645 Elliott Avenue West  #200  Seattle, WA 98119  ",
-        "Description": "None",
-        "Price": "Free"
-    },
-    "Disability is an Asset: An Evening with Haben Girma": {
+    "https://www.eventbrite.com/e/disability-is-an-asset-an-evening-with-haben-girma-registration-54882695620?aff=ebdssbdestsearch": {
+        "URL": "https://www.eventbrite.com/e/disability-is-an-asset-an-evening-with-haben-girma-registration-54882695620?aff=ebdssbdestsearch",
+        "Location": "North Ballroom Husky Union Building North Ballroom Husky Union Building 4001 East Stevens Way Northeast  North Ballroom Husky Union Building North Ballroom Husky Union Building 4001 East Stevens Way Northeast  North Ballroom  ",
         "Title": "Disability is an Asset: An Evening with Haben Girma",
-        "Date": "Wed, February 13, 2019",
-        "Location": " The Lyceum @ The Husky Union Building 4001 East Stevens Way Northeast  The Lyceum  Seattle, WA 98195  ",
-        "Description": "None",
-        "Price": "Free"
+        "Date": "2019-02-13",
+        "Time": "\n\t\t\t\t\t\t\tWed, February 13, 2019, 5:00 PM \u2013 7:00 PM PST\n\t\t\t\t\t\t",
+        "Description": "VENUE CHANGE: This event has moved to a larger venue the North Ballroom in the Husky Union Building (HUB). Now taking additional RSVP's.  VENUE CHANGE: This event has moved to a larger venue the North Ballroom in the Husky Union Building (HUB). Now taking additional RSVP's.  Image: A close-up of Haben Girma. She is smiling and wearing a black textured dress with a blue background behind her.  "
     },
-    "A Wake For The Seattle Viaduct": {
-        "Title": "A Wake For The Seattle Viaduct",
-        "Date": "Wed, January 23, 2019",
-        "Location": " Cafe Nordo (The Knife Room) 103 S Main St  Seattle, WA 98104  ",
-        "Description": "In early January, the Seattle viaduct will close for the last time. In February, the wrecking ball 
-                        will turn this beloved (or hated) structure to dust. Perhaps you drove on it every day to get back 
-                        and forth from work. Perhaps you ran on it during the Rock n\u2019 Roll Marathon, or used it every 
-                        time you went to a Mariners game.",
-        "Price": "Free"
+    "https://www.eventbrite.com/e/p4p-presents-models-of-disability-how-do-we-ensure-everyone-belongs-tickets-55034038290?aff=ebdssbdestsearch": {
+        "URL": "https://www.eventbrite.com/e/p4p-presents-models-of-disability-how-do-we-ensure-everyone-belongs-tickets-55034038290?aff=ebdssbdestsearch",
+        "Location": "Beaver Lake Lodge Beaver Lake Lodge Beaver Lake Lodge  Beaver Lake Lodge Beaver Lake Lodge Beaver Lake Lodge  25201 SE 24th St  ",
+        "Title": "P4P Presents: 'Models of Disability - How do we ensure everyone belongs?':",
+        "Date": "2019-04-30",
+        "Time": "\n\t\t\t\t\t\t\tTue, April 30, 2019, 7:00 PM \u2013 8:30 PM PDT\n\t\t\t\t\t\t",
+        "Description": "P4P Presents: 2019 Community Conversations Series: 'Models of Disability - How do we ensure everyone belongs?': P4P Presents: 2019 Community Conversations Series: 'Models of Disability - How do we ensure everyone belongs?': Are you wondering how to be a meaningful ally to disabled people, the largest minority in the US? Are you familiar with the medical and social models of disability, how they've influenced societal structures, and shape our thinking around disability and equity today? What is Disability Pride? Come join a conversation around these and other questions as we learn together how to begin to make sure that everyone belongs.\t "
+    },
+    "https://www.eventbrite.com/e/2019-transition-workshop-healthy-relationships-developmental-disabilities-tickets-53019118611?aff=ebdssbdestsearch": {
+        "URL": "https://www.eventbrite.com/e/2019-transition-workshop-healthy-relationships-developmental-disabilities-tickets-53019118611?aff=ebdssbdestsearch",
+        "Location": "Skagit Valley College- Angst Hall Room A135 Skagit Valley College- Angst Hall Room A135 2405 E. College Way  Skagit Valley College- Angst Hall Room A135 Skagit Valley College- Angst Hall Room A135 2405 E. College Way  Mount Vernon, WA 98273  ",
+        "Title": "2019 Transition Workshop: Healthy Relationships & Developmental Disabilitie...",
+        "Date": "2019-02-07",
+        "Time": "\n\t\t\t\t\t\t\tThu, February 7, 2019, 6:00 PM \u2013 7:30 PM PST\n\t\t\t\t\t\t"
     },
     ...
 }
