@@ -57,6 +57,35 @@ Following is the JSON generated -
     ...
 }
 ```
+```
+{
+    "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1428&calendar_id=333899&more_info=N&export_date=Jan%2027,%202019&category=8": {
+        "URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1422&calendar_id=333899&more_info=N&export_date=Mar%2002,%202019&category=8",
+        "Title": "Steven's Saturdays",
+        "Time": "9-11am 9am-2pm 12-2pm ",
+        "Location": "Steven's Pass\n\n\n\n\n\n\n\n\n\n\n",
+        "Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February. Lessons DO NOT meet on January 19th, February 2nd, or February 16th.9-11am9am-2pm12-2pm",
+        "Date": "2019-03-02 00:00:00"
+    },
+    "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1429&calendar_id=333899&more_info=N&export_date=Jan%2027,%202019&category=8": {
+        "URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1422&calendar_id=333899&more_info=N&export_date=Mar%2002,%202019&category=8",
+        "Title": "Steven's Saturdays",
+        "Time": "9-11am 9am-2pm 12-2pm ",
+        "Location": "Steven's Pass\n\n\n\n\n\n\n\n\n\n\n",
+        "Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February. Lessons DO NOT meet on January 19th, February 2nd, or February 16th.9-11am9am-2pm12-2pm",
+        "Date": "2019-03-02 00:00:00"
+    },
+    "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1430&calendar_id=333899&more_info=N&export_date=Jan%2030,%202019&category=8": {
+        "URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1422&calendar_id=333899&more_info=N&export_date=Mar%2002,%202019&category=8",
+        "Title": "Steven's Saturdays",
+        "Time": "9-11am 9am-2pm 12-2pm ",
+        "Location": "Steven's Pass\n\n\n\n\n\n\n\n\n\n\n",
+        "Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February. Lessons DO NOT meet on January 19th, February 2nd, or February 16th.9-11am9am-2pm12-2pm",
+        "Date": "2019-03-02 00:00:00"
+    },
+...
+}
+```
 # Lambda function
 This Lambda function is used to pull data from a S3 bucket and put this data into a dynamoDB
 ```
