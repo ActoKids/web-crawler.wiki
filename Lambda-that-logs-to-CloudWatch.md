@@ -10,16 +10,18 @@ Here is the function created in the AWS lambda panel:
 
 and here is the code:
 
-```java
-exports.handler = async (event) => {
-    // TODO implement
-    console.log('Logging Nork_Lambda!');
-    const response = {
-        statusCode: 200,
-        body: JSON.stringify('Hello from Nork_Lambda!'),
-    };
-    return response;
-};
+```python
+import json
+import logging
+logger = logging.getLogger()
+logger.setLevel(logging.INFO)
+
+def lambda_handler(event, context):
+    logging.info('Nork Lambda Test')
+    return {
+        'statusCode': 200,
+        'body': json.dumps('Hello from Lambda!')
+    }
 ```
 
 the function logs a message that is recorded in CloudWatch as shown here:
