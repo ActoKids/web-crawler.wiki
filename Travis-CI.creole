@@ -19,4 +19,20 @@
 
      Add a .travis.yml file to your repository to tell Travis CI what to do.
 
-Pull request builds are an essential part of Travis CI. Whenever a pull request is opened on GitHub, Travis CI builds it and updates the status icon on the pull request page.
+**Pull request builds are an essential part of Travis CI. Whenever a pull request is opened on GitHub, Travis CI builds it and updates the status icon on the pull request page.**
+
+Travis CI supports uploading to AWS Lambda.
+
+**A minimal configuration is:**
+
+{{{deploy:}}}
+{{{  provider: lambda}}}
+{{{  function_name: "lambda-test"}}}
+{{{  region: "us-east-1"}}}
+{{{  role: "your role"}}}
+{{{  runtime: "nodejs4.3"}}}
+{{{  handler_name: "handler"}}}
+
+You have to have an ARN role with policies attached with Lambda permission to deploy it on AWS Lambda.
+
+AWS credentials can be passed in via the access_key_id and secret_access_key parameters. If these are not set, Travis will fall back on the standard AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY environment variables. If you choose to provide parameters, it is recommended that you encrypt your secret access key. One way of doing so is encrypting it with Environmental Variable in Travis itself.
