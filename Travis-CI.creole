@@ -37,6 +37,6 @@ You have to have an ARN role with policies attached with Lambda permission to de
 
 AWS credentials can be passed in via the access_key_id and secret_access_key parameters. If these are not set, Travis will fall back on the standard AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY environment variables. If you choose to provide parameters, it is recommended that you encrypt your secret access key. One way of doing so is encrypting it with Environmental Variable in Travis itself.
 
-Successful deployment results would look like that
+**Successful deployment results would look like that:**
 [[https://github.com/dashinay/tt/blob/master/TravisResult.png|alt=travisbuild]]
 
