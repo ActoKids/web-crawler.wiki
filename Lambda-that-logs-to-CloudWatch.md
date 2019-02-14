@@ -1,9 +1,7 @@
 # Lambda function that logs message to CloudWatch
 
 ## I have created a lambda function that logs to CloudWatch.
-as you can see if you go to:
 
-https://mtgvv605f5.execute-api.us-west-2.amazonaws.com/default/Nork_lambda
 
 Here is the function created in the AWS lambda panel:
 [![](http://kyrrahnork.com/GitImages/lambdaFunction.PNG)](http://kyrrahnork.com/GitImages/lambdaFunction.PNG)
