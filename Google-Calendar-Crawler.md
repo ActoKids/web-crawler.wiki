@@ -6,14 +6,14 @@ Pip - https://pip.pypa.io/en/stable/installing/
 Google API - through a pip install below
 
 ### How it works
-The crawler uses a Google Play Developer token and OAuth to gain access to individual Google Calendars. From there, the crawler scrapes the event title, date, start time and end time.
+The crawler uses a gmail token and OAuth to gain access to individual Google Calendars. From there, the crawler scrapes the event for details.
 
 ### How to run
 Install Python and Pip. From there, you will run the following command:
 
 `$ pip install --upgrade google-api-python-client google-auth-httplib2 google-auth-oauthlib`
 
-Copy their code with your token and the program will return the 10 closest upcoming events on that calendar. This program converts that data into JSON format.
+The first time you run the program it will ask you to choose a calendar. From there, you may choose which one of your calendars to crawl with the program based on the email associated with that calendar.
 
 ### Example output
 ```    
