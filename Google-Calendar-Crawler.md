@@ -17,10 +17,6 @@ The first time you run the program it will ask you to choose a calendar. From th
 
 ### Example output
 ```    
-#1
-February 19th 2019, 2:05:35 pm
-VALID JSON (RFC 4627)
-Formatted JSON Data
 {  
    "NWBA National Championships - Juniors":{  
       "Status":"confirmed",
