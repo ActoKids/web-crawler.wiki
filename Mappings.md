@@ -1,7 +1,7 @@
 ### Related to: https://github.com/ActoKids/AD440_W19_CloudPracticum/issues/46
-<br>
+
 # Mappings
-<br>
+
 ### Mapping for eventbrite
 MAPPING_DICTIONARY = { <br>
     "Title": "name",<br>
