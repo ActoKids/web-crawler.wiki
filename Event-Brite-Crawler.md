@@ -1,10 +1,8 @@
-The EBCrawler scrapes a specified URL (Or more in the future) to pull the desired information.
+The EBCrawler crawls the specified url looking for more url's
 # Dependencies -
 Python - https://www.python.org/downloads/  
 Pip - https://pip.pypa.io/en/stable/installing/  
 Beautiful Soup 4 - pip install beautifulsoup4   
-Boto3 - pip install boto3   
-Selenium - pip install selenium   
 dateutil - pip install python-dateutil   
 datetime - pip install DateTime   
 
