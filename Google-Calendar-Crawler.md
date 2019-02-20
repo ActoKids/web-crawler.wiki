@@ -13,7 +13,10 @@ Install Python and Pip. From there, you will run the following command:
 
 `$ pip install --upgrade google-api-python-client google-auth-httplib2 google-auth-oauthlib`
 
-The first time you run the program it will ask you to choose a calendar. From there, you may choose which one of your calendars to crawl with the program based on the email associated with that calendar.
+The first time you run the program it will ask you to choose a calendar. From there, you may choose which one of your calendars to crawl with the program based on the email associated with that calendar. Make sure the folder holds the credentials.json and token.pickle files. Information for these can be found in the Secrets Manager.
+
+### Visual example
+
 
 ### Example output
 ```    
