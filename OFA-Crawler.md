@@ -7,11 +7,11 @@ dateutil - pip install python-dateutil
 datetime - pip install DateTime   
 
 # How it works
-Opens the website [https://outdoorsforall.org/events-news/calendar/](https://outdoorsforall.org/events-news/calendar/) and parses each page while gathering specific data to be used when producing the output json file. Displays timestamp of start time and end time, logs connecting to link successful or failed, and a queue of remaining url's.
+Opens the website [https://outdoorsforall.org/events-news/calendar/](https://outdoorsforall.org/events-news/calendar/) and parses three months of events from the current month. Produce a list of events' data and outout json file. Displays timestamp of start time and end time, logs connecting to link successful or failed, links of events found.
 
 # Running the crawler
-Make sure ALL dependencies are installed before running AND that you have ran EBCrawler.py first.
-Once done simply run the EBScraper.py script and wait until it finishes creating the json.
+Make sure ALL dependencies are installed before running AND that you have ran OFASraper.py first.
+Once done simply run the OFAScraper.py script and wait until it finishes creating the json.
 
 ![](https://media.giphy.com/media/MuE0EkrRmGh6wGpUiL/source.gif)
 ![](https://media.giphy.com/media/L12qSZojuelnfuXfIm/source.gif)
@@ -19,23 +19,298 @@ Once done simply run the EBScraper.py script and wait until it finishes creating
 Following is the JSON generated -   
 EventBrite
 ```
+
 {
-   "https://www.eventbrite.com/e/ofccp-tech-industry-town-hall-tickets-55916280099?aff=ebdssbdestsearch": {
-        "URL": "https://www.eventbrite.com/e/ofccp-tech-industry-town-hall-tickets-55916280099?aff=ebdssbdestsearch",
-        "Location": "OFCCP OFCCP 300 Fifth Avenue Suite 1100  OFCCP OFCCP 300 Fifth Avenue Suite 1100  Conference Rooms 811/815  ",
-        "Title": "OFCCP - Tech Industry Town Hall ",
-        "Date": "2019-02-28",
-        "Time": "\n\t\t\t\t\t\t\tThu, February 28, 2019, 8:30 AM \u2013 3:00 PM PST\n\t\t\t\t\t\t",
-        "Description": "\n\n**PLEASE NOTE: REGISTRATION FOR THIS EVENT WILL CLOSE FEBRUARY 26, 2019 AT MIDNIGHT**\nTech Industry Town Halls: OFCCP Wants to Help\nThe compliance assistance that OFCCP provides is free and critically important to ensuring that you and other federal contractors have the tools and resources you need to comply with the equal employment opportunity obligations required by Executive Order 11246, Section 503, and VEVRAA. We designed all of our fact sheets, educational webinars, frequently asked questions, and staffed Help Desk to assist you and other contractors understand and implement these obligations.  \nTo enhance the scope and quality of our outreach materials and events, OFCCP is holding a Town Hall meeting focused on the technology industry. The meeting is open to the public but will be of particular interest to human resource managers, equal employment opportunity specialists, chief compliance officers, and other personnel in the technology industry who are directly involved with ensuring their company\u2019s compliance with OFCCP\u2019s requirements. Workers, jobseekers, community groups and anyone interested in OFCCP and our work are also encouraged to attend.\nDuring the meeting, we want to obtain your views and learn more about the unique experiences of federal contractors in the technology industry when implementing and managing their equal employment opportunity requirements, and how we can help. If you are a worker, jobseeker, or interested organization we also want to hear from you about how we can improve our outreach to you or your organization.  \n\nSeating will be limited, so please register early. Please note only two tickets are available per organization on a first come, first serve basis. OFCCP reserves the right to cancel any attendee once their organization has reached the two ticket limit.\nIf you have questions about the event, or if you need disability accommodations to participate fully in the event, please contact Jaime Regan at 202-693-0114 or 202-693-0101.\n\n "
-    },
-    "https://www.eventbrite.com/e/atlas-obscura-society-seattle-searching-for-the-north-pacific-right-whale-tickets-55988947449?aff=ebdssbdestsearch": {
-        "URL": "https://www.eventbrite.com/e/atlas-obscura-society-seattle-searching-for-the-north-pacific-right-whale-tickets-55988947449?aff=ebdssbdestsearch",
-        "Location": "The Center for Wooden Boats Floating Boathouse Gallery The Center for Wooden Boats Floating Boathouse Gallery 1010 Valley Street  The Center for Wooden Boats Floating Boathouse Gallery The Center for Wooden Boats Floating Boathouse Gallery 1010 Valley Street  Seattle, Washington 98109  ",
-        "Title": "Atlas Obscura Society Seattle: Searching for the North Pacific Right Whale",
-        "Date": "2019-03-14",
-        "Time": "\n\t\t\t\t\t\t\tThu, March 14, 2019, 7:00 PM \u2013 8:30 PM PDT\n\t\t\t\t\t\t",
-        "Description": "\n\nJoin Kevin Campion, captain of the historic vessel Orion, at the Center for Wooden Boats to learn about right whales \u2014 some of the largest animals ever to exist. Kevin will share why these rarest of whales matter today, and his work to make the North Pacific right whale the mascot for the Northwest coast.  \nFewer than 200 years ago, thousands of North Pacific right whales swam in the waters of the Pacific Ocean. Today they number less than 50. The story of how we got to this point weaves ecology with industry, and geopolitics with adventure. And the story of how or if we save them is still being written.\nAt this event, you'll learn about the history of indigenous and industrial whaling in the regions of the North Pacific, explore the tragedies and mistakes of the past, and hear about efforts in place to preserve this magnificent mammal. Kevin will introduce us to the work of contemporary researchers and the extraordinary lengths they must go to in order to collect data, and will share stories of his own team\u2019s voyage to find and observe a North Pacific right whale. We will see clips from a film about this voyage, which is still in production, and listen to recordings of exquisitely beautiful whale songs.\nADDITIONAL DETAILS\n\nThis event will take place in the Floating Boathouse Gallery space, which is the wooden building closer to the water.\nThis event is open to all ages.\nParking options in the area can be found here, but the Center for Wooden Boats is also accessible by public transportation, including the South Lake Union Trolley.\nADA Accessible spaces are available for vehicles with disability permits or for visitors requiring drop-off in both the South parking lot and the North parking lot, next to MOHAI.  Follow the directions at the gate for access to this lot.\nThe dock and Boathouse gallery are wheelchair accessible, though the dock can be uneven or slippery depending on the weather.\n\nQUESTIONS?\nEmail Tamara Bunnell at tamara.bunnell@atlasobscura.com.\nStay connected! Subscribe to the Atlas Obscura Society Seattle newsletterand join  our Facebook groupfor a first glimpse at upcoming events.\nAdvance ticket sales only. All ticket sales are final. No refunds or exchanges.\n\n \n\n "
-    },
-    ...
-]
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1428&calendar_id=333899&more_info=N&export_date=Jan%2027,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1428&calendar_id=333899&more_info=N&export_date=Jan%2027,%202019&category=8",
+		"Title": "Summit Sundays",
+		"Time": "9-11am 9am-2pm 12-2pm ",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February.9-11am9am-2pm12-2pm",
+		"Date": "2019-01-27 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1429&calendar_id=333899&more_info=N&export_date=Jan%2027,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1429&calendar_id=333899&more_info=N&export_date=Jan%2027,%202019&category=8",
+		"Title": "Steven's Sundays",
+		"Time": "9-11am 9am-2pm 12-2pm ",
+		"Location": "Steven's Pass",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February. Lessons DO NOT meet on January 20th, February 3rd, or February 17th.9-11am9am-2pm12-2pm",
+		"Date": "2019-01-27 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1430&calendar_id=333899&more_info=N&export_date=Jan%2030,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1430&calendar_id=333899&more_info=N&export_date=Jan%2030,%202019&category=8",
+		"Title": "Downhill Skihawks",
+		"Time": "Unknown",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "The Skihawks are a racing team that is comprised of athletes with intellectual disabilities who train with Outdoors for All and compete in the Special Olympics."
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1419&calendar_id=333899&more_info=N&export_date=Feb%2001,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1419&calendar_id=333899&more_info=N&export_date=Feb%2001,%202019&category=8",
+		"Title": "Summit Friday Nights",
+		"Time": "4-6pm 4-9pm 7-9pm ",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February.4-6pm4-9pm7-9pm",
+		"Date": "2019-02-01 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1425&calendar_id=333899&more_info=N&export_date=Feb%2002,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1425&calendar_id=333899&more_info=N&export_date=Feb%2002,%202019&category=8",
+		"Title": "Downhill and Cross Country Skihawks",
+		"Time": "Unknown",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "The Skihawks are a racing team that is comprised of athletes with intellectual disabilities who train with Outdoors for All and compete in the Special Olympics.",
+		"Date": "2019-02-02 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1336&calendar_id=333899&more_info=N&export_date=Feb%2002,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1336&calendar_id=333899&more_info=N&export_date=Feb%2002,%202019&category=8",
+		"Title": "Summit Saturdays",
+		"Time": "9-11am 9am-2pm 12-2pm ",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February.9-11am9am-2pm12-2pm\u00a0",
+		"Date": "2019-02-02 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1421&calendar_id=333899&more_info=N&export_date=Feb%2002,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1421&calendar_id=333899&more_info=N&export_date=Feb%2002,%202019&category=8",
+		"Title": "Summit Saturday Nights",
+		"Time": "4-6pm 4-9pm 7-9pm ",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February.4-6pm4-9pm7-9pm",
+		"Date": "2019-02-02 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1360&calendar_id=333899&more_info=N&export_date=Feb%2002,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1360&calendar_id=333899&more_info=N&export_date=Feb%2002,%202019&category=8",
+		"Title": "Cross Country Skiing (Nordic)",
+		"Time": "Unknown",
+		"Location": "Summit at Snoqualmie (Summit EAST)",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowshoe experience. Lessons take place over the course of seven consecutive weekends in January and February."
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1426&calendar_id=333899&more_info=N&export_date=Feb%2002,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1426&calendar_id=333899&more_info=N&export_date=Feb%2002,%202019&category=8",
+		"Title": "Snowshoe Saturdays (Nordic)",
+		"Time": "Unknown",
+		"Location": "Summit at Snoqualmie (Summit EAST)",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowshoe experience. Lessons take place over the course of seven consecutive weekends in January and February."
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1427&calendar_id=333899&more_info=N&export_date=Feb%2002,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1427&calendar_id=333899&more_info=N&export_date=Feb%2002,%202019&category=8",
+		"Title": "Touring Saturdays (Nordic)",
+		"Time": "Unknown",
+		"Location": "Summit at Snoqualmie (Summit EAST)",
+		"Description": "This series is open to participants with previous experience snowshoeing or cross country skiing. The Touring program access remote trails, that require an intermediate - advanced level of experience. Participants may go extended periods of time without access to bathrooms, and will be expected to hydrate and eat independently out on the trails. Lessons take place over the course of seven consecutive weekends in January and February."
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1428&calendar_id=333899&more_info=N&export_date=Feb%2003,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1428&calendar_id=333899&more_info=N&export_date=Feb%2003,%202019&category=8",
+		"Title": "Summit Sundays",
+		"Time": "9-11am 9am-2pm 12-2pm ",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February.9-11am9am-2pm12-2pm",
+		"Date": "2019-02-03 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1430&calendar_id=333899&more_info=N&export_date=Feb%2006,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1430&calendar_id=333899&more_info=N&export_date=Feb%2006,%202019&category=8",
+		"Title": "Downhill Skihawks",
+		"Time": "Unknown",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "The Skihawks are a racing team that is comprised of athletes with intellectual disabilities who train with Outdoors for All and compete in the Special Olympics."
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1419&calendar_id=333899&more_info=N&export_date=Feb%2008,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1419&calendar_id=333899&more_info=N&export_date=Feb%2008,%202019&category=8",
+		"Title": "Summit Friday Nights",
+		"Time": "4-6pm 4-9pm 7-9pm ",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February.4-6pm4-9pm7-9pm",
+		"Date": "2019-02-08 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1425&calendar_id=333899&more_info=N&export_date=Feb%2009,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1425&calendar_id=333899&more_info=N&export_date=Feb%2009,%202019&category=8",
+		"Title": "Downhill and Cross Country Skihawks",
+		"Time": "Unknown",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "The Skihawks are a racing team that is comprised of athletes with intellectual disabilities who train with Outdoors for All and compete in the Special Olympics.",
+		"Date": "2019-02-09 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1336&calendar_id=333899&more_info=N&export_date=Feb%2009,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1336&calendar_id=333899&more_info=N&export_date=Feb%2009,%202019&category=8",
+		"Title": "Summit Saturdays",
+		"Time": "9-11am 9am-2pm 12-2pm ",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February.9-11am9am-2pm12-2pm\u00a0",
+		"Date": "2019-02-09 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1421&calendar_id=333899&more_info=N&export_date=Feb%2009,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1421&calendar_id=333899&more_info=N&export_date=Feb%2009,%202019&category=8",
+		"Title": "Summit Saturday Nights",
+		"Time": "4-6pm 4-9pm 7-9pm ",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February.4-6pm4-9pm7-9pm",
+		"Date": "2019-02-09 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1422&calendar_id=333899&more_info=N&export_date=Feb%2009,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1422&calendar_id=333899&more_info=N&export_date=Feb%2009,%202019&category=8",
+		"Title": "Steven's Saturdays",
+		"Time": "9-11am 9am-2pm 12-2pm ",
+		"Location": "Steven's Pass",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February. Lessons DO NOT meet on January 19th, February 2nd, or February 16th.9-11am9am-2pm12-2pm",
+		"Date": "2019-02-09 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1360&calendar_id=333899&more_info=N&export_date=Feb%2009,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1360&calendar_id=333899&more_info=N&export_date=Feb%2009,%202019&category=8",
+		"Title": "Cross Country Skiing (Nordic)",
+		"Time": "Unknown",
+		"Location": "Summit at Snoqualmie (Summit EAST)",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowshoe experience. Lessons take place over the course of seven consecutive weekends in January and February."
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1426&calendar_id=333899&more_info=N&export_date=Feb%2009,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1426&calendar_id=333899&more_info=N&export_date=Feb%2009,%202019&category=8",
+		"Title": "Snowshoe Saturdays (Nordic)",
+		"Time": "Unknown",
+		"Location": "Summit at Snoqualmie (Summit EAST)",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowshoe experience. Lessons take place over the course of seven consecutive weekends in January and February."
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1427&calendar_id=333899&more_info=N&export_date=Feb%2009,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1427&calendar_id=333899&more_info=N&export_date=Feb%2009,%202019&category=8",
+		"Title": "Touring Saturdays (Nordic)",
+		"Time": "Unknown",
+		"Location": "Summit at Snoqualmie (Summit EAST)",
+		"Description": "This series is open to participants with previous experience snowshoeing or cross country skiing. The Touring program access remote trails, that require an intermediate - advanced level of experience. Participants may go extended periods of time without access to bathrooms, and will be expected to hydrate and eat independently out on the trails. Lessons take place over the course of seven consecutive weekends in January and February."
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1428&calendar_id=333899&more_info=N&export_date=Feb%2010,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1428&calendar_id=333899&more_info=N&export_date=Feb%2010,%202019&category=8",
+		"Title": "Summit Sundays",
+		"Time": "9-11am 9am-2pm 12-2pm ",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February.9-11am9am-2pm12-2pm",
+		"Date": "2019-02-10 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1429&calendar_id=333899&more_info=N&export_date=Feb%2010,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1429&calendar_id=333899&more_info=N&export_date=Feb%2010,%202019&category=8",
+		"Title": "Steven's Sundays",
+		"Time": "9-11am 9am-2pm 12-2pm ",
+		"Location": "Steven's Pass",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February. Lessons DO NOT meet on January 20th, February 3rd, or February 17th.9-11am9am-2pm12-2pm",
+		"Date": "2019-02-10 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1430&calendar_id=333899&more_info=N&export_date=Feb%2013,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1430&calendar_id=333899&more_info=N&export_date=Feb%2013,%202019&category=8",
+		"Title": "Downhill Skihawks",
+		"Time": "Unknown",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "The Skihawks are a racing team that is comprised of athletes with intellectual disabilities who train with Outdoors for All and compete in the Special Olympics."
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1419&calendar_id=333899&more_info=N&export_date=Feb%2015,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1419&calendar_id=333899&more_info=N&export_date=Feb%2015,%202019&category=8",
+		"Title": "Summit Friday Nights",
+		"Time": "4-6pm 4-9pm 7-9pm ",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February.4-6pm4-9pm7-9pm",
+		"Date": "2019-02-15 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1425&calendar_id=333899&more_info=N&export_date=Feb%2016,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1425&calendar_id=333899&more_info=N&export_date=Feb%2016,%202019&category=8",
+		"Title": "Downhill and Cross Country Skihawks",
+		"Time": "Unknown",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "The Skihawks are a racing team that is comprised of athletes with intellectual disabilities who train with Outdoors for All and compete in the Special Olympics.",
+		"Date": "2019-02-16 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1336&calendar_id=333899&more_info=N&export_date=Feb%2016,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1336&calendar_id=333899&more_info=N&export_date=Feb%2016,%202019&category=8",
+		"Title": "Summit Saturdays",
+		"Time": "9-11am 9am-2pm 12-2pm ",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February.9-11am9am-2pm12-2pm\u00a0",
+		"Date": "2019-02-16 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1421&calendar_id=333899&more_info=N&export_date=Feb%2016,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1421&calendar_id=333899&more_info=N&export_date=Feb%2016,%202019&category=8",
+		"Title": "Summit Saturday Nights",
+		"Time": "4-6pm 4-9pm 7-9pm ",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February.4-6pm4-9pm7-9pm",
+		"Date": "2019-02-16 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1360&calendar_id=333899&more_info=N&export_date=Feb%2016,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1360&calendar_id=333899&more_info=N&export_date=Feb%2016,%202019&category=8",
+		"Title": "Cross Country Skiing (Nordic)",
+		"Time": "Unknown",
+		"Location": "Summit at Snoqualmie (Summit EAST)",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowshoe experience. Lessons take place over the course of seven consecutive weekends in January and February."
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1426&calendar_id=333899&more_info=N&export_date=Feb%2016,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1426&calendar_id=333899&more_info=N&export_date=Feb%2016,%202019&category=8",
+		"Title": "Snowshoe Saturdays (Nordic)",
+		"Time": "Unknown",
+		"Location": "Summit at Snoqualmie (Summit EAST)",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowshoe experience. Lessons take place over the course of seven consecutive weekends in January and February."
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1427&calendar_id=333899&more_info=N&export_date=Feb%2016,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1427&calendar_id=333899&more_info=N&export_date=Feb%2016,%202019&category=8",
+		"Title": "Touring Saturdays (Nordic)",
+		"Time": "Unknown",
+		"Location": "Summit at Snoqualmie (Summit EAST)",
+		"Description": "This series is open to participants with previous experience snowshoeing or cross country skiing. The Touring program access remote trails, that require an intermediate - advanced level of experience. Participants may go extended periods of time without access to bathrooms, and will be expected to hydrate and eat independently out on the trails. Lessons take place over the course of seven consecutive weekends in January and February."
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1428&calendar_id=333899&more_info=N&export_date=Feb%2017,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1428&calendar_id=333899&more_info=N&export_date=Feb%2017,%202019&category=8",
+		"Title": "Summit Sundays",
+		"Time": "9-11am 9am-2pm 12-2pm ",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February.9-11am9am-2pm12-2pm",
+		"Date": "2019-02-17 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1430&calendar_id=333899&more_info=N&export_date=Feb%2020,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1430&calendar_id=333899&more_info=N&export_date=Feb%2020,%202019&category=8",
+		"Title": "Downhill Skihawks",
+		"Time": "Unknown",
+		"Location": "The Summit at Snoqualmie",
+		"Description": "The Skihawks are a racing team that is comprised of athletes with intellectual disabilities who train with Outdoors for All and compete in the Special Olympics."
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1422&calendar_id=333899&more_info=N&export_date=Feb%2023,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1422&calendar_id=333899&more_info=N&export_date=Feb%2023,%202019&category=8",
+		"Title": "Steven's Saturdays",
+		"Time": "9-11am 9am-2pm 12-2pm ",
+		"Location": "Steven's Pass",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February. Lessons DO NOT meet on January 19th, February 2nd, or February 16th.9-11am9am-2pm12-2pm",
+		"Date": "2019-02-23 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1429&calendar_id=333899&more_info=N&export_date=Feb%2024,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1429&calendar_id=333899&more_info=N&export_date=Feb%2024,%202019&category=8",
+		"Title": "Steven's Sundays",
+		"Time": "9-11am 9am-2pm 12-2pm ",
+		"Location": "Steven's Pass",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February. Lessons DO NOT meet on January 20th, February 3rd, or February 17th.9-11am9am-2pm12-2pm",
+		"Date": "2019-02-24 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1422&calendar_id=333899&more_info=N&export_date=Mar%2002,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1422&calendar_id=333899&more_info=N&export_date=Mar%2002,%202019&category=8",
+		"Title": "Steven's Saturdays",
+		"Time": "9-11am 9am-2pm 12-2pm ",
+		"Location": "Steven's Pass",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February. Lessons DO NOT meet on January 19th, February 2nd, or February 16th.9-11am9am-2pm12-2pm",
+		"Date": "2019-03-02 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1429&calendar_id=333899&more_info=N&export_date=Mar%2003,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1429&calendar_id=333899&more_info=N&export_date=Mar%2003,%202019&category=8",
+		"Title": "Steven's Sundays",
+		"Time": "9-11am 9am-2pm 12-2pm ",
+		"Location": "Steven's Pass",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February. Lessons DO NOT meet on January 20th, February 3rd, or February 17th.9-11am9am-2pm12-2pm",
+		"Date": "2019-03-03 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1422&calendar_id=333899&more_info=N&export_date=Mar%2009,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1422&calendar_id=333899&more_info=N&export_date=Mar%2009,%202019&category=8",
+		"Title": "Steven's Saturdays",
+		"Time": "9-11am 9am-2pm 12-2pm ",
+		"Location": "Steven's Pass",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February. Lessons DO NOT meet on January 19th, February 2nd, or February 16th.9-11am9am-2pm12-2pm",
+		"Date": "2019-03-09 00:00:00"
+	},
+	"https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1429&calendar_id=333899&more_info=N&export_date=Mar%2010,%202019&category=8": {
+		"URL": "https://localendar.com/event?DAM=PublishedEvent&m=333899&event_id=1429&calendar_id=333899&more_info=N&export_date=Mar%2010,%202019&category=8",
+		"Title": "Steven's Sundays",
+		"Time": "9-11am 9am-2pm 12-2pm ",
+		"Location": "Steven's Pass",
+		"Description": "This series is open to participants of all abilities, with all levels of ski or snowboard experience. Lessons take place over the course of seven consecutive weekends in January and February. Lessons DO NOT meet on January 20th, February 3rd, or February 17th.9-11am9am-2pm12-2pm",
+		"Date": "2019-03-10 00:00:00"
+	}
+}
 ```
