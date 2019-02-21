@@ -7,7 +7,7 @@ dateutil - pip install python-dateutil
 datetime - pip install DateTime   
 
 # How it works
-Opens the url's found in the eventbrite_url_data.json file and parses each page while gathering specific data to be used when producing the output json file. Displays timestamp of start time and end time, logs connecting to link successful or failed, and a queue of remaining url's.
+Opens the website [https://outdoorsforall.org/events-news/calendar/](https://outdoorsforall.org/events-news/calendar/) and parses each page while gathering specific data to be used when producing the output json file. Displays timestamp of start time and end time, logs connecting to link successful or failed, and a queue of remaining url's.
 
 # Running the crawler
 Make sure ALL dependencies are installed before running AND that you have ran EBCrawler.py first.
