@@ -75,28 +75,6 @@ The first time you run the program it will ask you to choose a calendar. From th
       "Location":"Washington Middle School, 2101 S Jackson St, Seattle, WA 98144, USA",
       "Email":"ejohnson98396@gmail.com",
       "Start Time":"2019-03-26T18:00:00-07:00"
-   },
-   "Wheelchair Basketball Practice":{  
-      "Status":"confirmed",
-      "URL":"https://www.google.com/calendar/event?eid=M2V1b2JtdDE4bG9oazVzNnAyajRncjU4b2tfMjAxOTA0MDZUMTgwMDAwWiBlam9obnNvbjk4Mzk2QG0",
-      "End Time":"2019-04-06T15:00:00-07:00",
-      "Description":"Wheelchair basketball practice for all ages with Seattle Adaptive Sports.\nJoin a team practice....bring your water bottle and enthusiasm for basketball.\nPrep 11am - 1pm\nVarsity 11am \u2013 2pm\nAdults Noon - 3pm\n\nEckstein Middle School\n\n3003 NE 75th St\nSeattle, WA 98115\n(north of the UW in Ravenna area)\nAll participants must have the ability to follow a sequence of instruction and have adequate upper body control. Some equipment is available for loaning.",
-      "Title":"Wheelchair Basketball Practice",
-      "Date":null,
-      "Location":"Eckstein Middle School, 3003 NE 75th St, Seattle, WA 98115, USA",
-      "Email":"ejohnson98396@gmail.com",
-      "Start Time":"2019-04-06T11:00:00-07:00"
-   },
-   "Seattle Adaptive Tennis":{  
-      "Status":"confirmed",
-      "URL":"https://www.google.com/calendar/event?eid=Nmk0YzVhcnZlMmM4cHVpaWw0cmxkdDZkbWtfMjAxOTA1MTdUMDEwMDAwWiBlam9obnNvbjk4Mzk2QG0",
-      "End Time":"2019-05-16T19:30:00-07:00",
-      "Description":"\nSit or Standing, come join us for adaptive tennis skill building sessions. Open for youth & adults, beginner to advance. \n\nLearn from Anthony Anderson, top ranked doubles sit tennis player in the USA and\nDan James, retired Team USA wheelchair tennis coach of 20 yrs. \n\n\nBring your water bottle and enthusiasm for tennis!!\nLimited equipment available to loan: tennis rackets and sports wheelchairs\n\nAll participants must have the ability to follow a sequence of instruction and have adequate upper body control.",
-      "Title":"Seattle Adaptive Tennis",
-      "Date":null,
-      "Location":"Tennis Center at Sand Point, 7135 Sportsfield Dr NE, Seattle, WA 98115, USA",
-      "Email":"ejohnson98396@gmail.com",
-      "Start Time":"2019-05-16T18:00:00-07:00"
    }
 }
 ```
