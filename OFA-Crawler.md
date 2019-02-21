@@ -13,7 +13,7 @@ Opens the website [https://outdoorsforall.org/events-news/calendar/](https://out
 Make sure ALL dependencies are installed before running AND that you have ran OFASraper.py first.
 Once done simply run the OFAScraper.py script and wait until it finishes creating the json.
 
-![Screen1](https://ibb.co/v3pWHyZ)
+![Screen1](http://tinyurl.com/y5x8pdqk)
 ![Screen2](https://imgur.com/a/Qrs6m0k)
 
 # Example of output
