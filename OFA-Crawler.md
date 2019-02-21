@@ -13,7 +13,7 @@ Opens the website [https://outdoorsforall.org/events-news/calendar/](https://out
 Make sure ALL dependencies are installed before running AND that you have ran OFASraper.py first.
 Once done simply run the OFAScraper.py script and wait until it finishes creating the json.
 
-![](https://media.giphy.com/media/MuE0EkrRmGh6wGpUiL/source.gif)
+
 ![](https://media.giphy.com/media/L12qSZojuelnfuXfIm/source.gif)
 # Example of output
 Following is the JSON generated -   
