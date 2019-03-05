@@ -1,2 +1,2 @@
 # Dev Environment - 
-# Functions, Triggers, and Automation:
+## Functions, Triggers, and Automation:
