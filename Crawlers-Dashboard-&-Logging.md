@@ -24,3 +24,5 @@ This dashboard and logging will monitor the lambda functions and to make sure th
 * Click on crawlerlogs -> Create Log Stream -> Enter name of log stream -> Create Log Stream
 [![](http://i68.tinypic.com/2m60hg3.jpg)](http://i68.tinypic.com/2m60hg3.jpg)
 
+## Example Log Display
+[![](http://i64.tinypic.com/1zy9geq.jpg)](http://i64.tinypic.com/1zy9geq.jpg)
