@@ -11,6 +11,8 @@ This dashboard and logging will monitor the lambda functions and to make sure th
 * Click on Add widget -> Choose Widget type -> Configure
 [![](http://i63.tinypic.com/1xn9l.jpg)](http://i63.tinypic.com/1xn9l.jpg)
 
+* Click on All metrics -> Lambda -> By Function Name -> Select all metrics from a function -> Create widget
+[![](http://i64.tinypic.com/xduu0x.jpg)](http://i64.tinypic.com/xduu0x.jpg)
 
 Running the crawler
 Make sure ALL dependencies are installed before running AND that you have ran OFASraper.py first.
