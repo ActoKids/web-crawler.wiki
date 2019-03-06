@@ -17,4 +17,6 @@ This dashboard and logging will monitor the lambda functions and to make sure th
 * Dashboard is ready for both EC2 and Google Calendar
 [![](http://i65.tinypic.com/281bmlg.png)](http://i65.tinypic.com/281bmlg.png)
 
-
+## How to add log events to Logging-
+* Click on Logs -> Actions -> Create log group -> Enter log name "crawlerlog" -> Create log group
+[![](http://i63.tinypic.com/1g6y1.jpg)](http://i63.tinypic.com/1g6y1.jpg)
