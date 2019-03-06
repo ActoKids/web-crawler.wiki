@@ -8,7 +8,11 @@ This dashboard and logging will monitor the lambda functions and to make sure th
 * Click on AWS CloudWatch -> Dashboard -> Create dashboard
 [![](http://i65.tinypic.com/o6mn89.jpg)](http://i65.tinypic.com/o6mn89.jpg)
 
-# Running the crawler
+* Click on Add widget -> Choose Widget type -> Configure
+[![](http://i63.tinypic.com/1xn9l.jpg)](http://i63.tinypic.com/1xn9l.jpg)
+
+
+Running the crawler
 Make sure ALL dependencies are installed before running AND that you have ran OFASraper.py first.
 Once done simply run the OFAScraper.py script and wait until it finishes creating the json.
 
