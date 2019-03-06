@@ -5,7 +5,8 @@ This dashboard and logging will monitor the lambda functions and to make sure th
 * ad440-w19-lambda-crawler-googlecrawler
 
 ## How to add to function's metrics to dashboard-
-Opens the website [https://outdoorsforall.org/events-news/calendar/](https://outdoorsforall.org/events-news/calendar/) and parses three months of events from the current month. Produce a list of events' data and outout json file. Displays timestamp of start time and end time, logs connecting to link successful or failed, links of events found.
+* Click on AWS CloudWatch -> Dashboard -> Create dashboard
+[![](http://i65.tinypic.com/o6mn89.jpg)](http://i65.tinypic.com/o6mn89.jpg)
 
 # Running the crawler
 Make sure ALL dependencies are installed before running AND that you have ran OFASraper.py first.
