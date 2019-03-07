@@ -20,5 +20,5 @@ def lambda_handler(event, context):
     ec2.start_instances(InstanceIds=instances)
     print('started your instances: ' + str(instances))
 ```
-![](http://tinypic.com/view.php?pic=23sywwx&s=9)
+![](http://oi63.tinypic.com/23sywwx.jpg)
 OFAScraper and SSScraper on AWS
