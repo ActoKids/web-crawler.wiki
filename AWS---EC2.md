@@ -20,5 +20,35 @@ def lambda_handler(event, context):
     ec2.start_instances(InstanceIds=instances)
     print('started your instances: ' + str(instances))
 ```
-![](http://oi63.tinypic.com/23sywwx.jpg)
-OFAScraper and SSScraper on AWS
+[![](http://oi63.tinypic.com/23sywwx.jpg)](http://oi63.tinypic.com/23sywwx.jpg)     
+<br>
+To test this Lambda just simply press "Test" You should see a green success box upon instance start.         
+<br>
+[![](http://oi63.tinypic.com/14dk5nc.jpg)](http://oi63.tinypic.com/14dk5nc.jpg)
+
+# EC2
+EC2 is run on a Windows Server 2016 environment using T2.Micro specs (Which is free tier for AWS)
+<br>
+Once you have started the Lambda proceed over to the EC2 instance. You should see that the instance is now running. From here you can stop, restart, or terminate the instance.
+<br>
+[![](http://oi64.tinypic.com/xbwflu.jpg)](http://oi64.tinypic.com/xbwflu.jpg)
+<br>
+During this time the EC2 will run both OFAScraper and SSScraper and will run until the script ends.
+
+# Dynamo
+As we put the entries into Dynamo, UUID's are created and implemented with the rest of the data to ensure unique entries.
+<br>
+Below is the example output of the data from EC2
+<br>
+## OFA data
+[![](http://oi66.tinypic.com/el1m5d.jpg)](http://oi66.tinypic.com/el1m5d.jpg)
+<br>
+## SS data
+[![](http://oi67.tinypic.com/2cdd75l.jpg)](http://oi67.tinypic.com/2cdd75l.jpg)
+
+# Cloudwatch
+Once the scripts finish the log files ofalog.log and sslog.log are sent over to Cloudwatch
+## OFA logs   
+[![](http://oi67.tinypic.com/s4mhl3.jpg)](http://oi67.tinypic.com/s4mhl3.jpg)
+## SS logs   
+[![](http://oi64.tinypic.com/2z4b9sh.jpg)](http://oi64.tinypic.com/2z4b9sh.jpg)
