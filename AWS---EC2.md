@@ -1,3 +1,4 @@
+**UPDATE 03/13** - Ec2 is no longer being used, this walk through is using an older version plan of our OFACrawler + SSScraper. Once I have made changes to dynamo this will completely cease to work. Until then the lambda function ec2launcher no longer is functional, please launch ec2 manually. 
 # AWS - EC2
 Welcome, this page is dedicated to informing on how to use the EC2 instance to scrape Outdoor's for All and Shadow Seals.   
 **Outdoor's for All** -   
