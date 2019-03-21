@@ -5,7 +5,7 @@ Access to AWS Lambda and DynamoDB
 
 ### How it works
 The crawler uses a gmail token and OAuth to gain access to individual Google Calendars. From there, the crawler scrapes the calendar for event details. The calendar being scraped depends on the email associated with it. In order to change the calendar, first add it to the gmail account you want to use as your base. From there, you can change the calendar you'd like to scrape by changing the email on line 50 in the lambda_function.py file:
-`events_result = service.events().list(calendarId="whateverEmailYouWant"...`
+`events_result=service.events().list(calendarId="whateverEmailYouWant"...`
 
 ### How to run
 Install Python and Pip. From there, you will run the following command:
