@@ -19,61 +19,29 @@ Open AWS Lambda, create a new function. When you open that function, go down to 
 
 ### Example output
 ```    
-{  
-   "NWBA National Championships - Juniors":{  
-      "Status":"confirmed",
-      "URL":"https://www.google.com/calendar/event?eid=NDI3NXB0YmEyczBuMjNvb21zazZyZjBjZzUgZWpvaG5zb245ODM5NkBt",
-      "End Time":null,
-      "Description":"The Seattle Jr Sonics - Varsity team will be in Chicago for Nationals. Congratulations team on your hard work this season to qualify as a Top 16 team. #GoSonics\n\n\nDrop by for some games \n\nTBA",
-      "Title":"NWBA National Championships - Juniors",
-      "Date":"2019-03-29",
-      "Location":"null",
-      "Email":"ejohnson98396@gmail.com",
-      "Start Time":null
-   },
-   "Sled Hockey Practice":{  
-      "Status":"confirmed",
-      "URL":"https://www.google.com/calendar/event?eid=aHVpcjYyM3Jnc3JqMzRjcWtoY2NlMjAxdmdfMjAxOTAzMzFUMTk0NTAwWiBlam9obnNvbjk4Mzk2QG0",
-      "End Time":"2019-03-31T14:45:00-07:00",
-      "Description":"\nSled Hockey practice for all ages with Seattle Adaptive Sports.\nJoin a team practice....bring your water bottle and enthusiasm for hockey.\n\n\n* Development Ice Time for Skills and Practice session (ALL) 12:45am - 1:45pm\n* Advance Competition Practice (invite) 12:45pm - 1:45pm (locker room pre-ice 12:15pm)\n\nSno-King Arena - Renton\n12620 164th Ave SE\nRenton, WA 98059\nArrive 30 minutes early to get ready to get on the ice timely.\n\nTRY IT FREE - Join us and try sled hockey for FREE over 4 consecutive practice dates. Then decide if this is a sport for you.\n\nAll participants must have the ability to follow a sequence of instruction and have adequate upper body control. Some equipment is available for loaning.",
-      "Title":"Sled Hockey Practice",
-      "Date":null,
-      "Location":"Sno-King Ice - Renton, 12620 164th Ave SE, Renton, WA 98059, USA",
-      "Email":"ejohnson98396@gmail.com",
-      "Start Time":"2019-03-31T12:45:00-07:00"
-   },
-   "NWBA National Championships - Women":{  
-      "Status":"confirmed",
-      "URL":"https://www.google.com/calendar/event?eid=NGplOHUzaWxidWliZmlndTdha3FqdHNucjYgZWpvaG5zb245ODM5NkBt",
-      "End Time":null,
-      "Description":"The Seattle Storm wheelchair basketball team team will be in Chicago for Nationals. Congratulations team on your hard work this season to qualify as a Top 10 team. #GoSonics\n\nDrop by for some games\nTBA",
-      "Title":"NWBA National Championships - Women",
-      "Date":"2019-03-29",
-      "Location":"null",
-      "Email":"ejohnson98396@gmail.com",
-      "Start Time":null
-   },
-   "NWBA National Championships - Division III":{  
-      "Status":"confirmed",
-      "URL":"https://www.google.com/calendar/event?eid=M3ZrOWwxbzZhcXZvOGlua2JibzdvNWJya2UgZWpvaG5zb245ODM5NkBt",
-      "End Time":null,
-      "Description":"The Seattle Sonics Division III team will be in Chicago for Nationals. Congratulations team on your hard work this season to qualify as a Top 16 team. #GoSonics\n\nDrop by for some games\nGYM\nBroadway Amory Pack\n5917 N Boardway\nChicago, Il 60660",
-      "Title":"NWBA National Championships - Division III",
-      "Date":"2019-04-05",
-      "Location":"5917 N Boardway, Chicago, Il 60660 ",
-      "Email":"ejohnson98396@gmail.com",
-      "Start Time":null
-   },
-   "Tuesday Night Basketball":{  
-      "Status":"confirmed",
-      "URL":"https://www.google.com/calendar/event?eid=MTA3bTB0aHZhcTlpNnFkazBpcDBzdG9xY3ZfMjAxOTAzMjdUMDEwMDAwWiBlam9obnNvbjk4Mzk2QG0",
-      "End Time":"2019-03-26T20:00:00-07:00",
-      "Description":"\nGreat pick-up game of wheelchair basketball\n\nWashington Middle School\n2101 S Jackson St \n\nSeattle 98144 \n\nCost: FREE\n\nQuestions?? email info@seattleadaptivesports.org or call 206.963.0916",
-      "Title":"Tuesday Night Basketball",
-      "Date":null,
-      "Location":"Washington Middle School, 2101 S Jackson St, Seattle, WA 98144, USA",
-      "Email":"ejohnson98396@gmail.com",
-      "Start Time":"2019-03-26T18:00:00-07:00"
-   }
-}
+"event_id": str(uuid.uuid5(uuid.NAMESPACE_DNS, event['summary'] + event['start'].get('date'))), 
+                                        "event_name": event['summary'], 
+                                        'description': event['description'], 
+                                        'contact_email': "info@seattleadaptivesports.org", 
+                                        'event_status': event['status'], 
+                                        'location_address': event['location'], 
+                                        'event_link': event['htmlLink'], 
+                                        'start_date_time': event['start'].get('date'), 
+                                        'end_date_time': 'Contact Organizer for Details', 
+                                        'activity_type': 'Contact Organizer for Details', 
+                                        'org_name': 'Seattle Adaptive Sports', 
+                                        'frequency': 'Once', 
+                                        'cost': 'Contact Organizer for Details',
+                                        'min_age': '?', 
+                                        'max_age': '?', 
+                                        'disability_types': 'Contact Organizer for Details', 
+                                        'inclusive_event': 'Contact Organizer for Details', 
+                                        'approver': 'Contact Organizer for Details', 
+                                        'created_timestamp': str(datetime.now()), 
+                                        'contact_name': 'Organization Admin', 
+                                        'contact_phone': '(206)963-0916', 
+                                        'location_name': 'Contact Organizer for Details', 
+                                        'picture_url': 'https://pbs.twimg.com/profile_images/494134906/Seattle_Adaptive_Sports_Logo_400x400.gif', 
+                                        'user_name': 'Admin'},
+                                        ConditionExpression = "attribute_not_exists(event_id)"
 ```
