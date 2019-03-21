@@ -8,14 +8,14 @@ The crawler uses a gmail token and OAuth to gain access to individual Google Cal
 `events_result=service.events().list(calendarId="whateverEmailYouWant"...`
 
 ### How to run
-Install Python and Pip. From there, you will run the following command:
+Make sure you have access to AWS Lambda. 
 
-`$ pip install --upgrade google-api-python-client google-auth-httplib2 google-auth-oauthlib`
+Go to [our GitHub Google lambda](https://github.com/ActoKids/web-crawler/tree/dev/scripts/lambda/google) and save that zip folder locally. If you delete the token.pickle file, the first time you run the program it will ask you to choose a gmail account. The lambda function has an email account already in place on line 50. Simply change that email to the one associated with the calendar you want to scrape and the program will scrape that calendar data and write it to DynamoDB. Once you have successfully ran the program outside of Lambda, you can move forward.
 
-The first time you run the program it will ask you to choose a calendar. From there, you may choose which one of your calendars to crawl with the program based on the email associated with that calendar.
+Open AWS Lambda, create a new function. When you open that function, go down to 'Function code' and for 'Code entry type' select 'Upload a .zip file'. Upload the zip file and create a new Test event at the top of the page (you can name this whatever you want). When you hit 'Test', the function will run and write to DynamoDB.
 
 ### Visual example
-![](https://media.giphy.com/media/4JU3lx31w6NCSmLsqF/source.gif)
+![](https://media.giphy.com/media/EEzugR0dmLbQQ3wtOS/source.gif)
 
 ### Example output
 ```    
