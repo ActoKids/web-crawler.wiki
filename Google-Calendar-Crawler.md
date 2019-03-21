@@ -18,30 +18,4 @@ Open AWS Lambda, create a new function. When you open that function, go down to 
 ![](https://media.giphy.com/media/EEzugR0dmLbQQ3wtOS/source.gif)
 
 ### Example output
-```    
-"event_id": str(uuid.uuid5(uuid.NAMESPACE_DNS, event['summary'] + event['start'].get('date'))), 
-                                        "event_name": event['summary'], 
-                                        'description': event['description'], 
-                                        'contact_email': "info@seattleadaptivesports.org", 
-                                        'event_status': event['status'], 
-                                        'location_address': event['location'], 
-                                        'event_link': event['htmlLink'], 
-                                        'start_date_time': event['start'].get('date'), 
-                                        'end_date_time': 'Contact Organizer for Details', 
-                                        'activity_type': 'Contact Organizer for Details', 
-                                        'org_name': 'Seattle Adaptive Sports', 
-                                        'frequency': 'Once', 
-                                        'cost': 'Contact Organizer for Details',
-                                        'min_age': '?', 
-                                        'max_age': '?', 
-                                        'disability_types': 'Contact Organizer for Details', 
-                                        'inclusive_event': 'Contact Organizer for Details', 
-                                        'approver': 'Contact Organizer for Details', 
-                                        'created_timestamp': str(datetime.now()), 
-                                        'contact_name': 'Organization Admin', 
-                                        'contact_phone': '(206)963-0916', 
-                                        'location_name': 'Contact Organizer for Details', 
-                                        'picture_url': 'https://pbs.twimg.com/profile_images/494134906/Seattle_Adaptive_Sports_Logo_400x400.gif', 
-                                        'user_name': 'Admin'},
-                                        ConditionExpression = "attribute_not_exists(event_id)"
-```
+Fields provided to DynamoDB include event name, description, date, location, minimum/maximum age, contact email, name, phone, cost, and a link to the event URL.
